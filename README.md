@@ -1,32 +1,37 @@
 # Hi, I'm Ekin Efe Gungor
-  
-Final-year Computer Science student in Warsaw (AI and Data Science, graduating June 2027). I build web apps, Linux servers and small hardware projects. I like knowing how a thing works, from the wire to the button on the screen.
-  
-I use AI tools like Claude Code every day, and I test everything by hand.
+
+Final-year Computer Science student in Warsaw (AI and Data Science, graduating June 2027) and web developer intern. I build web apps, Linux servers and small hardware projects. I like knowing how a thing works, from the wire to the button on the screen.
+
+I use AI tools like Claude Code every day, and I test every change myself.
 
 I'm looking for a junior or part-time role in Warsaw (hybrid or remote is fine too).
-  
-<!-- **Looking for:** a junior or part-time role in Warsaw (hybrid or remote is fine too). -->
-  
+
 ## Featured
-  
-- **[PlannedLost](https://plannedlost.com/)** is a walking-route planner for European cities. It is built with React, TypeScript and Cloudflare Workers. The code is private for now, and a public version is coming.
-  
+
+- **[Planned Lost](https://plannedlost.com/)**: a walking-route planner for 13+ European cities (React, TypeScript, Cloudflare Workers, D1). Founder and lead developer, built with one friend. 1,000+ commits and 2,000+ automated tests. The code is private.
+- **ALLOY**: an offline-first tracker for running and gym training that works as an installable web app (Svelte, Cloudflare Workers, D1). Private repository.
+
 ## Projects
-  
+
 | Project | What it is | Stack |
 |---|---|---|
-| [ticket-manager](https://github.com/ekinefe/ticket-manager) | Self-hosted Kanban board with ticket IDs, per-project roles and live updates | TypeScript, Hono, SQLite, Cloudflare Workers |
-| [CW_keyer-GNR](https://github.com/ekinefe/CW_keyer-GNR) | Morse code keyer I designed, soldered and programmed | KiCad, Arduino, C++, Qt 6 |
+| CNN Art Exhibition | Repaints a photo in the style of a painting (neural style transfer), built for a university deep learning exhibition | Python, PyTorch, Docker, Cloudflare Workers |
+| [ticket-manager](https://github.com/ekinefe/ticket-manager) | Kanban board with ticket IDs, per-project roles and live updates | TypeScript, Hono, SQLite, Cloudflare Workers |
+| Transcripter (private) | Offline app that turns videos into timed .srt subtitles, with optional translation | Python, faster-whisper, Ollama |
+| Accounting voucher tool (private) | Replaces a broken Excel/VBA macro: turns bank exports into accounting vouchers | Python, FastAPI |
+| [CW_keyer-GNR](https://github.com/ekinefe/CW_keyer-GNR) | Morse code keyer I designed, soldered and programmed | KiCad, Arduino, C++ |
 | [CW_trainer-GNR](https://github.com/ekinefe/CW_trainer-GNR) | Morse trainer with Koch method, echo and transmit modes | Qt 6, C++ |
 | [GNR_Scanner](https://github.com/ekinefe/GNR_Scanner) | Terminal UI for Linux security scans (ClamAV, RKHunter) with live system stats | Python, Textual |
-| [Transcripter](https://github.com/ekinefe/Transcripter)  (Private) | Offline app that turns videos into timestamped .srt subtitles, with optional translation and a multi-video queue | Python, faster-whisper, Ollama, JavaScript |
-| [voucher_to_TOKBYS](https://github.com/ekinefe/voucher_to_TOKBYS)  (Private)| Replaces an Excel/VBA macro: builds accounting vouchers from two bank export files, with a local browser UI and a one-click Windows package | Python, JavaScript, HTML/CSS |
+
+## Home lab
+
+An old ThinkPad running Ubuntu Server, in daily use: self-hosted Gitea and CI runners take long-running jobs off my main PC. Docker, Tailscale, Cloudflare Tunnel, nightly backups with a tested restore.
 
 ## Tools I use
 
-TypeScript, React, Vue, PHP (Laravel), Python (FastAPI), SQL, C++, Bash, Git, GitHub Actions, Docker, Linux (Fedora, Ubuntu Server), LaTeX.
+PHP (Laravel, Filament), TypeScript, React, Vue/Nuxt, Svelte, Python (FastAPI), SQL, C++, Bash, Git, GitHub Actions, Docker, Linux (Fedora, Ubuntu Server).
 
 ## Contact
-  
+
 - LinkedIn: [linkedin.com/in/ekin-efe-gungor](https://www.linkedin.com/in/ekin-efe-gungor/)
+- Email: [ekinefegnr@gmail.com](mailto:ekinefegnr@gmail.com)
